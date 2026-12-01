@@ -1,5 +1,9 @@
 # makefun-boost-x-daily-20261129-2300
 
+[![make.fun · boost-x-daily-20261129-2300](https://make.fun/badge/boost-x-daily-20261129-2300.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-2300/yuyan5319-crypto/makefun-boost-x-daily-20261129-2300/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-2300/yuyan5319-crypto/makefun-boost-x-daily-20261129-2300/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+
 Entry for make.fun's "Boost make.fun's newest posts on X" bounty ($121 USDC over 50 places). Up to 4 posts of my own on X, each quoting or directly replying to a different one of make.fun's newest posts on [@makefunai](https://x.com/makefunai), each carrying make.fun or @makefunai and my play code in its own words. Places go by score: 2 points per repost and per quote, 1 point per like, summed across the posts. The post addresses are listed in `POSTS.json`; `main.ts` copies that list to the output directory for the grader.
 
 ## The four drafts
